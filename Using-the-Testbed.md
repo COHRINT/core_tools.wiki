@@ -1,5 +1,5 @@
 ## Running an experiment
-In order to run an experiment, navigate to the your Core Tools folder and run the startup shell script.
+In order to run an experiment, navigate to the Core Tools folder and run the startup shell script.
 ```
 $ ./run.sh
 ```
