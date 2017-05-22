@@ -5,10 +5,8 @@ $ python gui.py
 ``` 
 In order to configure the experiment, select the desired parameters in both panes, including the robots to be used. Then click 'SAVE' to save the chosen parameters. Make sure the file is named 'config.yaml,' and overwrite the existing config.yaml file in the top level of the Core Tools repo. Then click 'RUN' to begin running the experiment. Proceed to the next section for running the experiment.
 
-
-
 ## Running an experiment
-In order to run an experiment, start the interface navigate to the Core Tools folder and run the startup shell script.
+In order to run an experiment, start the interface. Alternatively, navigate to the Core Tools folder and run the startup shell script. This will use the parameters currently saved in 'config.py'
 ```
 $ ./run.sh
 ```
