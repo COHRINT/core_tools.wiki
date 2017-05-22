@@ -1,3 +1,6 @@
+## Config Interface
+The parameters for running an experiment can be configured using the provided user interface.
+
 ## Running an experiment
 In order to run an experiment, navigate to the Core Tools folder and run the startup shell script.
 ```
