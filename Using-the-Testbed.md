@@ -19,8 +19,13 @@ Once all robots have been connected, and the vicon_nav.launch file run on each, 
 **NOTE**
 Currently creating a new map requires the map.py file in the map_tools directory of the Cops and Robots repository
 
-## The Observation Interface
-There is a provided interface for making observations for the current POMDP experiment. This interface allows a user, when prompted, to make an observation about the position of a robber robot relative to a cop robot, and will display the belief of the cop robot (in development). Under the hood, the interface is a ROS service using a custom message type. The interface itself is written using PyQt5. In order to modify the observations sent, the service response and request message types must be modified. These are found in core_tools/observatio_interface/msg.
+## Observation Interface
+There is a provided interface for making observations for the current POMDP experiment. This interface allows a user, when prompted, to make an observation about the position of a robber robot relative to a cop robot, and will display the belief of the cop robot (in development). Run the interface by navigating to core_tools/observation_interface/src and running
+```
+$ python observation_interface_GUI.py
+```
+
+Under the hood, the interface is a ROS service using a custom message type. The interface itself is written using PyQt5. In order to modify the observations sent, the service response and request message types must be modified. These are found in core_tools/observation_interface/msg.
 
 ### Options for main_tester.py
 There are several options available in the default experiment code that can be changed depending on the experiment. These options can be found and changed in the config.yaml file in the top level of the Core Tools directory.
